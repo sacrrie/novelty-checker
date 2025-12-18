@@ -1,0 +1,41 @@
+# Sample Configuration for Novelty Check
+# Copy this file and modify for your research question
+
+research_question: "Can commercial text-to-image models (DALL-E, Imagen, Stable Diffusion) generate synthetic training data for remote sensing object detection?"
+
+search_queries:
+  - "text-to-image synthetic data object detection"
+  - "diffusion models remote sensing detection"
+  - "synthetic aerial imagery object detection"
+  - "GAN data augmentation satellite images"
+  - "DALL-E remote sensing training data"
+  - "stable diffusion aerial object detection"
+  - "synthetic data YOLO detection"
+  - "generated images computer vision detection"
+  - "text-guided generation object detection"
+  - "commercial AI image generation training data"
+  - "synthetic satellite imagery detection"
+  - "artificial data aerial object detection"
+  - "generated training data remote sensing"
+  - "text-to-image models object detection"
+  - "diffusion models computer vision training"
+
+year_start: 2022
+year_end: 2025
+
+output_dir: "./novelty_check_results"
+
+# Early stopping thresholds (stop when novelty threats confirmed)
+early_stop_exact_matches: 2    # Stop after N exact matches
+early_stop_high_threats: 4     # Stop after N high-threat papers
+
+# Performance settings
+max_concurrent_llm_calls: 50   # Concurrent API calls
+max_papers_per_query: 5000      # Papers per search query (OpenAlex limit: 10k)
+batch_size: 5                   # Papers per LLM call
+checkpoint_interval: 100        # Save progress every N papers
+
+# API configuration (can be overridden with environment variables)
+openalex_email: "your-email@example.com"
+llm_api_base: "https://api.deepseek.com"
+llm_model: "deepseek-chat"
