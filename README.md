@@ -40,7 +40,7 @@ export LLM_MODEL="deepseek-chat"  # Optional
 
 ### 3. Create Sample Config
 ```bash
-python novelty_check.py --create-sample-config
+python scripts/novelty_check.py --create-sample-config
 ```
 
 ### 4. (Optional) Prepare Journal List
@@ -60,16 +60,16 @@ Or use LLM-suggested journals automatically.
 ### 5. Run Analysis
 ```bash
 # Basic search
-python novelty_check.py --config sample_config.yaml
+python scripts/novelty_check.py --config sample_config.yaml
 
 # With journal list
-python novelty_check.py --question "Your research question" --queries "query1,query2,query3" --journal-csv my_journals.csv
+python scripts/novelty_check.py --question "Your research question" --queries "query1,query2,query3" --journal-csv my_journals.csv
 
 # With LLM-suggested journals
-python novelty_check.py --question "Your research question" --queries "query1,query2,query3" --use-llm-journals
+python scripts/novelty_check.py --question "Your research question" --queries "query1,query2,query3" --use-llm-journals
 
 # Command line only
-python novelty_check.py --question "Your research question" --queries "query1,query2,query3"
+python scripts/novelty_check.py --question "Your research question" --queries "query1,query2,query3"
 ```
 
 ## How It Works
@@ -196,7 +196,7 @@ Does federated learning preserve privacy in autonomous vehicle coordination syst
 
 ### CLI Mode
 ```bash
-python novelty_check.py \
+python scripts/novelty_check.py \
   --question "Can diffusion models generate synthetic training data for aerial object detection?" \
   --queries "diffusion models aerial detection,synthetic data remote sensing,text-to-image satellite,YOLO synthetic training" \
   --output-dir "./my_novelty_check"
@@ -220,7 +220,7 @@ batch_size: 5
 ```
 
 ```bash
-python novelty_check.py --config my_research.yaml
+python scripts/novelty_check.py --config my_research.yaml
 ```
 
 ## Cost Estimation
@@ -310,13 +310,13 @@ examples/simple_journal_list.csv
 ### Usage Examples
 ```bash
 # Use our remote sensing journal list
-python novelty_check.py \
+python scripts/novelty_check.py \
   --question "Can diffusion models generate synthetic training data for aerial object detection?" \
   --queries "diffusion models aerial detection,synthetic remote sensing" \
   --journal-csv examples/remote_sensing_journals.csv
 
 # Use with LLM suggestions + existing list
-python novelty_check.py \
+python scripts/novelty_check.py \
   --question "Your question" \
   --queries "q1,q2" \
   --journal-csv examples/computer_vision_journals.csv \

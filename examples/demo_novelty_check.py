@@ -62,8 +62,9 @@ def run_demo():
     print(f"Created demo config: {config_file}")
 
     # Get the script directory
-    script_dir = Path(__file__).parent
-    novelty_check_script = script_dir / "novelty_check.py"
+    current_dir = Path(__file__).parent
+    project_root = current_dir.parent
+    novelty_check_script = project_root / "scripts" / "novelty_check.py"
 
     if not novelty_check_script.exists():
         print(f"ERROR: novelty_check.py not found at {novelty_check_script}")

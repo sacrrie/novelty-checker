@@ -1040,5 +1040,3 @@ Examples:
         print(f"  Decision: {synthesis.get('go_no_go', 'N/A')}")
 
 
-if __name__ == "__main__":
-    asyncio.run(main())

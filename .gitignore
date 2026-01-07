@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+novelty_check_results/
+demo_results/
+sample_config.yaml
+*.egg-info/
+dist/
+build/

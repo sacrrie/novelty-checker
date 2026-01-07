@@ -10,10 +10,10 @@ import sys
 import asyncio
 from pathlib import Path
 
-# Add current directory to path
-sys.path.insert(0, str(Path(__file__).parent))
+# Add lib directory to path
+sys.path.insert(0, str(Path(__file__).parent.parent / "lib"))
 
-from novelty_check import Config, ProgressTracker, analyze_paper_optimized
+from novelty_checker import Config, ProgressTracker, analyze_paper_optimized
 from openai import AsyncOpenAI
 from dotenv import load_dotenv
 
